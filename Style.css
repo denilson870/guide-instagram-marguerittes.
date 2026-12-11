@@ -1,0 +1,336 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --orange: #e58a00;
+  --orange-dark: #bd6900;
+  --background: #fff8ee;
+  --text: #30271f;
+  --muted: #746b62;
+  --white: #ffffff;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.top {
+  text-align: center;
+  padding: 45px 20px 55px;
+  background: linear-gradient(135deg, #f8a51c, #e46b21);
+  color: white;
+  border-radius: 0 0 35px 35px;
+}
+
+.brand-mark {
+  width: 65px;
+  height: 65px;
+  border: 2px solid white;
+  border-radius: 20px;
+  margin: auto auto 15px;
+  display: grid;
+  place-items: center;
+  font-size: 45px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(30px, 7vw, 46px);
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+h1 span {
+  color: #fff1c8;
+}
+
+.intro {
+  max-width: 430px;
+  margin: auto;
+}
+
+.container {
+  width: min(100% - 30px, 620px);
+  margin: 30px auto;
+}
+
+.progress-area {
+  margin-bottom: 25px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.progress-track {
+  height: 9px;
+  background: #eadbca;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0;
+  background: var(--orange);
+  border-radius: 20px;
+  transition: width 0.35s ease;
+}
+
+.card {
+  background: var(--white);
+  border-radius: 22px;
+  padding: 28px 23px;
+  box-shadow: 0 8px 30px rgba(80, 52, 20, 0.08);
+}
+
+.wizard-step {
+  display: none;
+  animation: appear 0.35s ease;
+}
+
+.wizard-step.active {
+  display: block;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.big-icon {
+  font-size: 55px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 25px;
+  margin-bottom: 15px;
+  line-height: 1.3;
+}
+
+h3 {
+  margin: 25px 0 12px;
+}
+
+.card > p {
+  margin-bottom: 17px;
+  color: var(--muted);
+}
+
+.step-number {
+  background: #fff0d6;
+  color: var(--orange-dark);
+  width: 43px;
+  height: 43px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 21px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.step-label {
+  color: var(--orange-dark) !important;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 15px;
+  margin-top: 13px;
+  border-radius: 13px;
+  border: none;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+.primary {
+  background: var(--orange);
+  color: white;
+}
+
+.secondary {
+  background: #fff0d6;
+  color: #895000;
+}
+
+.instagram {
+  background: linear-gradient(110deg, #f9a31a, #e52d73, #8739bd);
+  color: white;
+}
+
+.device-option {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 13px;
+  margin: 20px 0 5px;
+  background: #fff8ee;
+  border-radius: 13px;
+}
+
+.device-icon {
+  font-size: 30px;
+}
+
+.device-option p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.instructions {
+  padding-left: 23px;
+  margin: 20px 0;
+}
+
+.instructions li {
+  padding-left: 5px;
+  margin-bottom: 13px;
+}
+
+.tip {
+  background: #fff4dc;
+  border-left: 4px solid var(--orange);
+  padding: 15px;
+  border-radius: 8px;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px;
+  margin: 20px 0;
+  border: 1px solid #eee1d4;
+  border-radius: 15px;
+  overflow-wrap: anywhere;
+}
+
+.profile-icon {
+  min-width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 35px;
+  background: linear-gradient(135deg, #f9a31a, #d52d91, #8739bd);
+}
+
+.profile-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.small-note {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+.finish {
+  text-align: center;
+}
+
+.success-message {
+  background: #e9f8ed;
+  color: #237b3b;
+  padding: 17px;
+  border-radius: 13px;
+  font-weight: bold;
+  margin: 22px 0;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 22px 5px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.nav-button {
+  background: transparent;
+  border: 1px solid #e4d3bf;
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.nav-button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.footer-small {
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+@media (max-width: 400px) {
+  .card {
+    padding: 23px 17px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
